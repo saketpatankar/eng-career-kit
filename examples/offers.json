@@ -1,0 +1,5 @@
+[
+  {"name": "Offer A", "base": 150000, "bonus_pct": 10, "equity_grant": 200000, "equity_haircut": 0.8, "sign_on": 20000, "vest_years": 4, "cliff_years": 1},
+  {"name": "Offer B", "base": 170000, "bonus_pct": 15, "equity_grant": 80000, "equity_haircut": 1.0, "sign_on": 0, "vest_years": 4, "cliff_years": 0},
+  {"name": "Startup C", "base": 130000, "bonus_pct": 0, "equity_grant": 300000, "equity_haircut": 0.2, "sign_on": 0, "vest_years": 4, "cliff_years": 1}
+]
